@@ -1,0 +1,56 @@
+.header {
+    font-size: 60px;
+    color: rgb(14, 174, 54);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.desc {
+    font-size: 30px;
+    text-align: center;
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+
+}
+
+.links a {
+  text-decoration: none;
+  font-size: 20px; 
+  text-transform: uppercase; 
+}
+
+.form-data {
+    background-color: rgb(108, 184, 134);
+    padding: 30px;
+    width: 40%;
+    display: flex;
+    margin: auto;
+}
+
+.label {
+    padding-bottom: 10px;
+    text-transform: uppercase;
+}
+
+form {
+    width: 100%;
+    input {
+        width: 80%;
+        padding: 10px;
+    }
+}
+
+.gender {
+    display: block;
+}
+
+.gender-select {
+    display: flex;
+    background-color: brown;
+    align-items: flex-start;
+    gap: 0;
+}
